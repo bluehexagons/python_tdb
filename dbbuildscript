@@ -137,7 +137,7 @@ CREATE TABLE match ( -- data about individual matches within an event
 	losergain real,
 	rated int default 0
 );
-CREATE INDEX matchorder_index ON match(orderstamp);
+CREATE INDEX matchorder_index ON match(matchorder);
 CREATE INDEX matchevent_index ON match(eventid);
 CREATE TABLE matchdata ( -- extra data about matches
 	matchid int,
