@@ -60,13 +60,13 @@ snsalt = config.get('location', 'snsalt')
 pwrepetitions = config.getint('location', 'pwrepetitions')
 ```
 
-### How to run this
+### Runtime requirements
 
-I'm not sure.
-
-### What use is it
-
-I'm not sure about this, either.
+This snapshot targeted Google App Engine's Python 2.7 runtime. `app.yaml`
+selects `pd.py` as the entry point and webapp2 2.5.1 as a dependency. Startup
+loads `conf.ini` and initializes `data.sqlite` from `dbbuildscript` when the
+database is absent. Running it as a service requires porting it to a supported
+Python runtime and reviewing the authentication and session handling.
 
 ## More reading
 
